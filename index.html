@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,32 +7,32 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<section>
-<header>
-    <h2><a href="#"  class= "logo"><img src="Media/Logo.png" alt="Logo de D&D"></a></h2>
-    <div class ="Inicio">
-        <a href="#dndinfo">Que es D&D</a>
-        <a href="#">Como Jugar</a>
-        <a href="#">Comunidad</a>
-        <a href="#">Comprar</a>
-    </div>
-</header>  
-<div class="Contenido">
-    <div class="info">
-        <h4>¡EMPIEZA TU AVENTURA EN DUNGEONS & DRAGONS!</h4>
-        <h2>FORJA TU <br> LEYENDA HOY</h2>
-        <a href="#" class="jugar-btn">¡Comienza Ahora!</a>
-    </div>
-</div>
-</section>
+    <section class="hero">
+        <header>
+            <h2><a href="#" class="logo"><img src="Media/Logo.png" alt="Logo de D&D"></a></h2>
+            <nav class="Inicio">
+                <a href="#dndinfo">Que es D&D</a>
+                <a href="#como-jugar">Como Jugar</a>
+                <a href="#comunidad">Comunidad</a>
+                <a href="#">Comprar</a>
+            </nav>
+        </header>  
+        <div class="Contenido">
+            <div class="info">
+                <h4>¡EMPIEZA TU AVENTURA EN DUNGEONS & DRAGONS!</h4>
+                <h2>FORJA TU <br> LEYENDA HOY</h2>
+                <a href="#" class="jugar-btn">¡Comienza Ahora!</a>
+            </div>
+        </div>
+    </section>
 
-<body class="dndinfo">
-    <div class="dnd">
-        <h2>¿Qué es Dungeons & Dragons?</h2>
-        <p>Dungeons & Dragons (D&D) es un juego de rol de mesa que ha cautivado a jugadores de todo el mundo durante décadas. En este juego, los participantes asumen el papel de aventureros en un mundo de fantasía, donde pueden explorar mazmorras, enfrentarse a criaturas míticas y vivir emocionantes historias. D&D combina la narración creativa con la estrategia y la colaboración, lo que lo convierte en una experiencia única para aquellos que buscan sumergirse en un universo lleno de magia y misterio.</p>
-</body>
+    <section id="dndinfo" class="dnd-section">
+        <div class="dnd-texto">
+            <h2>¿Qué es Dungeons & Dragons?</h2>
+            <p>Dungeons & Dragons (D&D) es un juego de rol de mesa que ha cautivado a jugadores de todo el mundo durante décadas. En este juego, los participantes asumen el papel de aventureros en un mundo de fantasía...</p>
+        </div>
 
-<div class="columnas">
+        <div class="columnas">
             <div class="col1">
                 <h3>Imaginación</h3>
                 <p>Tú decides qué hacer y a dónde ir en un mundo abierto.</p>
@@ -45,7 +45,44 @@
                 <h3>Aventura</h3>
                 <p>Explora ruinas antiguas y enfréntate a dragones legendarios.</p>
             </div>
-    </div>
+        </div>
+    </section>
 
-</body>
+    <section id="como-jugar" class="seccion-dnd">
+        <div class="contenedor">
+            <h2 class="titulo">Cómo Empezar tu Aventura</h2>
+            <div class="pasos-juego">
+                <div class="paso">
+                    <div class="numero">1</div>
+                    <h3>El DM Narra</h3>
+                    <p>El Dungeon Master describe la escena y los desafíos que te rodean.</p>
+                </div>
+                <div class="paso">
+                    <div class="numero">2</div>
+                    <h3>Tú Decides</h3>
+                    <p>Dices qué quieres hacer. ¡Tu imaginación es el único límite!</p>
+                </div>
+                <div class="paso">
+                    <div class="numero">3</div>
+                    <h3>El Dado Decide</h3>
+                    <p>Lanzas el d20 para ver si logras tu hazaña o si el destino tiene otros planes.</p>
+                </div>
+            </div>
+            <button id="btn-dados" class="jugar-btn">Lanzar Dado d20</button>
+        </div>
+    </section>
+
+    <section id="comunidad" class="seccion-comunidad">
+        <div class="overlay-comunidad">
+            <h2 class="titulo-dorado">Únete a la Taberna</h2>
+            <p>Forma parte de la comunidad más grande de aventureros en español.</p>
+            <div class="redes">
+                <a href="#" class="red-link">Discord</a>
+                <a href="#" class="red-link">Foros</a>
+                <a href="#" class="red-link">Eventos</a>
+            </div>
+        </div>
+    </section>
+    <script src="script.js">
+    </script>
 </html>
