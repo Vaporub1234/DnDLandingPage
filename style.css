@@ -154,11 +154,12 @@ body .dnd{
     background-image: url(Media/comunidad.jpg);
     background-size: cover;
     background-position: center;
-     -webkit-mask-image: linear-gradient(to bottom, black 85%, transparent 100%);
-    mask-image: linear-gradient(to bottom, black 85%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 15%, black 85%, transparent 100%);
+    mask-image: linear-gradient(to bottom, transparent 0%, black 15%, black 85%, transparent 100%);
 }
 
 .dnd-texto {
+    border-radius: 30px;
     max-width: 800px;
     margin-bottom: 40px;
 }
@@ -214,8 +215,8 @@ body .dnd{
     background-position: center;
     padding: 80px 20px;    
     text-align: center;
-     -webkit-mask-image: linear-gradient(to bottom, black 85%, transparent 100%);
-    mask-image: linear-gradient(to bottom, black 85%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 15%, black 95%, transparent 100%);
+    mask-image: linear-gradient(to bottom, transparent 0%, black 15%, black 95%, transparent 100%);
 }
 
 .seccion-dnd .jugar-btn {
@@ -230,8 +231,8 @@ body .dnd{
     background-size: cover;
     background-position: center;
     position: relative;    
-    -webkit-mask-image: linear-gradient(to bottom, black 85%, transparent 100%);
-    mask-image: linear-gradient(to bottom, black 85%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 15%, black 90%, transparent 100%);
+    mask-image: linear-gradient(to bottom, transparent 0%, black 15%, black 90%, transparent 100%);
 }
 
 .overlay-comunidad {
@@ -262,4 +263,194 @@ body .dnd{
 .red-link:hover {
     background: #d4a31a;
     color: #000;
+}
+
+@media (max-width: 1024px) {
+    header {
+        padding: 0px 40px;
+    }
+
+    header .Inicio a {
+        padding: 20px 30px;
+    }
+
+    active, header .Inicio a:hover {
+        padding: 0px 30px;
+    }
+
+    .Contenido .info h2 {
+        font-size: 38px;
+        padding: 10px 30px;
+    }
+
+    .Contenido .info h4 {
+        font-size: 24px;
+    }
+
+    .col1, .col2, .col3 {
+        width: 280px;
+        height: 380px;
+    }
+
+    .titulo {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 10px 20px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        min-height: auto;
+    }
+
+    .logo img {
+        width: 150px;
+    }
+
+    header .Inicio {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    header .Inicio a {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+
+    active, header .Inicio a:hover {
+        padding: 0px 15px;
+    }
+
+    .Contenido .info h4 {
+        font-size: 20px;
+        padding: 10px;
+    }
+
+    .Contenido .info h2 {
+        font-size: 28px;
+        padding: 10px 20px;
+    }
+
+    .Contenido .info .jugar-btn {
+        margin-left: 20px;
+    }
+
+    .columnas {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .col1, .col2, .col3 {
+        width: 90%;
+        max-width: 400px;
+        height: 350px;
+    }
+
+    .titulo {
+        font-size: 1.6rem;
+        padding: 0px 20px;
+    }
+
+    .dnd-section {
+        padding: 60px 15px;
+    }
+
+    .seccion-dnd {
+        padding: 60px 15px;
+    }
+
+    .seccion-comunidad {
+        height: auto;
+        min-height: 350px;
+    }
+
+    .pasos-juego {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .paso {
+        min-width: unset;
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .numero {
+        font-size: 2.2rem;
+    }
+
+    .redes {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        padding: 10px 15px;
+    }
+
+    .logo img {
+        width: 120px;
+    }
+
+    header .Inicio a {
+        padding: 8px 10px;
+        font-size: 12px;
+    }
+
+    active, header .Inicio a:hover {
+        padding: 0px 10px;
+    }
+
+    .Contenido .info h4 {
+        font-size: 17px;
+    }
+
+    .Contenido .info h2 {
+        font-size: 22px;
+        padding: 10px 15px;
+    }
+
+    .Contenido .info .jugar-btn {
+        margin-left: 15px;
+        padding: 8px 20px;
+        font-size: 14px;
+    }
+
+    .col1, .col2, .col3 {
+        width: 95%;
+        height: 300px;
+        padding: 20px;
+    }
+
+    .titulo {
+        font-size: 1.3rem;
+        padding: 0px 15px;
+    }
+
+    .dnd-section {
+        padding: 40px 10px;
+    }
+
+    .seccion-dnd {
+        padding: 40px 10px;
+    }
+
+    .numero {
+        font-size: 1.8rem;
+    }
+
+    .red-link {
+        padding: 8px 18px;
+        font-size: 13px;
+    }
+
+    body .dnd {
+        padding: 30px 15px;
+    }
 }
